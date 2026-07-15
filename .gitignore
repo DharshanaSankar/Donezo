@@ -1,0 +1,45 @@
+# --- Python ---
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.eggs/
+build/
+dist/
+*.egg
+
+# --- Virtual environments ---
+venv/
+.venv/
+env/
+ENV/
+
+# --- Donezo runtime data (do not commit user data or logs) ---
+data/
+logs/
+*.db
+*.db-journal
+*.sqlite
+*.sqlite3
+
+# --- PyInstaller ---
+*.spec
+!installer.spec
+
+# --- VS Code ---
+.vscode/
+!.vscode/settings.json.example
+
+# --- OS files ---
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# --- Testing / coverage ---
+.pytest_cache/
+.coverage
+htmlcov/
+
+# --- Environment / secrets ---
+.env
+.env.*
